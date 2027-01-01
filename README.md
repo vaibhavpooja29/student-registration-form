@@ -1,20 +1,72 @@
-# React + Vite
+# Student Registration Form
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive and user-friendly Student Registration Form built using React.js and Bootstrap. This project demonstrates React controlled components, form handling, and custom form validation.
 
-Currently, two official plugins are available:
+## Project Preview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+_Add your registration form screenshot here._
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Clean and professional registration form design
+- Responsive layout using Bootstrap
+- Controlled form components using React `useState`
+- Multiple input fields:
+  - Student Name
+  - Email Address
+  - Password
+  - Mobile Number
+- Custom form validation
+- Error messages for invalid inputs
+- Form submission handling
 
-## Expanding the ESLint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React.js
+- JavaScript (ES6+)
+- Bootstrap
+- CSS3
+- HTML5
+- Vite
 
-# student-registration-form
+## Concepts Practiced
 
-A student registration form built using React.js with controlled components and custom form validation.
+- React Functional Components
+- `useState` Hook
+- Controlled Components
+- Event Handling
+- Form Validation
+- Conditional Rendering
+- `event.preventDefault()`
+
+## Installation and Setup
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/vaibhavpooja29/student-registration-form.git
+```
+
+2. Open the project folder:
+
+```bash
+cd student-registration-form
+```
+
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server:
+
+```bash
+npm run dev
+```
+
+## Author
+
+**Pooja Farakte**
+
+GitHub: https://github.com/vaibhavpooja29
