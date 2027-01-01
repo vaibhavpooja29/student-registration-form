@@ -73,4 +73,4 @@ GitHub: https://github.com/vaibhavpooja29
 
 ## Project Preview
 
-![Student Registration Form](.src/homepage.png)
+![Student Registration Form](./src/homepage.png)
