@@ -70,3 +70,7 @@ npm run dev
 **Pooja Farakte**
 
 GitHub: https://github.com/vaibhavpooja29
+
+## Project Preview
+
+![Student Registration Form](.src/homepage.png)
