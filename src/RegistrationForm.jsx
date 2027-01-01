@@ -75,85 +75,118 @@ const RegistrationForm = () => {
   };
 
   return (
-    <div className="container mt-4">
-      <h2 className="mb-4">Student Registration Form</h2>
+    <div className="container py-5">
+      <div className="row justify-content-center">
+        <div className="col-md-7 col-lg-5">
 
-      <form onSubmit={handleSubmit} noValidate>
+          <div className="card registration-card shadow-lg border-0">
 
-        {/* Student Name */}
-        <input
-          className="form-control mt-3"
-          type="text"
-          name="Student_Name"
-          value={formData.Student_Name}
-          onChange={handleChange}
-          placeholder="Enter Student Name"
-        />
+            <div className="card-body p-4 p-md-5">
 
-        {errors.Student_Name && (
-          <p className="text-danger mt-1">
-            {errors.Student_Name}
-          </p>
-        )}
+              <h2 className="text-center fw-bold text-primary mb-2">
+                Student Registration
+              </h2>
 
-        {/* Email */}
-        <input
-          className="form-control mt-3"
-          type="email"
-          name="Email"
-          value={formData.Email}
-          onChange={handleChange}
-          placeholder="Enter Email"
-        />
+              <p className="text-center text-muted mb-4">
+                Please fill in your details
+              </p>
 
-        {errors.Email && (
-          <p className="text-danger mt-1">
-            {errors.Email}
-          </p>
-        )}
+              <form onSubmit={handleSubmit} noValidate>
 
-        {/* Password */}
-        <input
-          className="form-control mt-3"
-          type="password"
-          name="Password"
-          value={formData.Password}
-          onChange={handleChange}
-          placeholder="Enter Password"
-        />
+                {/* Student Name */}
+                <div className="mb-3">
+                  <label className="form-label fw-semibold">
+                    Student Name
+                  </label>
+                  <input
+                    type="text"
+                    name="Student_Name"
+                    value={formData.Student_Name}
+                    onChange={handleChange}
+                    className={`form-control ${errors.Student_Name ? "is-invalid" : ""}`}
+                    placeholder="Enter your name"
+                  />
+                  {errors.Student_Name && (
+                    <p className="text-danger mt-1">
+                      {errors.Student_Name}
+                    </p>
+                  )}
+                </div>
 
-        {errors.Password && (
-          <p className="text-danger mt-1">
-            {errors.Password}
-          </p>
-        )}
+                {/* Email */}
+                <div className="mb-3">
+                  <label className="form-label fw-semibold">
+                    Email Address
+                  </label>
+                  <input
+                    type="email"
+                    name="Email"
+                    value={formData.Email}
+                    onChange={handleChange}
+                    className={`form-control ${errors.Email ? "is-invalid" : ""}`}
+                    placeholder="Enter your email"
+                  />
+                  {errors.Email && (
+                    <p className="text-danger mt-1">
+                      {errors.Email}
+                    </p>
+                  )}
+                </div>
+                {/* Password */}
+                <div className="mb-3">
+                  <label className="form-label fw-semibold">
+                    Password
+                  </label>
+                  <input
+                    type="password"
+                    name="Password"
+                    value={formData.Password}
+                    onChange={handleChange}
+                    className={`form-control ${errors.Password ? "is-invalid" : ""}`}
+                    placeholder="Enter password"
+                  />
+                </div>
 
-        {/* Mobile Number */}
-        <input
-          className="form-control mt-3"
-          type="tel"
-          name="Mobile_Number"
-          value={formData.Mobile_Number}
-          onChange={handleChange}
-          placeholder="Enter Mobile Number"
-        />
+                {errors.Password && (
+                  <p className="text-danger mt-1">
+                    {errors.Password}
+                  </p>
+                )}
 
-        {errors.Mobile_Number && (
-          <p className="text-danger mt-1">
-            {errors.Mobile_Number}
-          </p>
-        )}
+                {/* Mobile */}
+                <div className="mb-4">
+                  <label className="form-label fw-semibold">
+                    Mobile Number
+                  </label>
+                  <input
+                    type="tel"
+                    name="Mobile_Number"
+                    value={formData.Mobile_Number}
+                    onChange={handleChange}
+                    className={`form-control ${errors.Mobile_Number ? "is-invalid" : ""}`}
+                    placeholder="Enter mobile number"
+                  />
+                </div>
 
-        {/* Submit Button */}
-        <button
-          type="submit"
-          className="btn btn-primary mt-4"
-        >
-          Register
-        </button>
+                {errors.Mobile_Number && (
+                  <p className="text-danger mt-1">
+                    {errors.Mobile_Number}
+                  </p>
+                )}
 
-      </form>
+                <button type="submit" className="btn btn-primary w-100 fw-semibold py-2">
+                  Register Now
+                </button>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </div>
     </div>
+
+
+
   );
 };
 
